@@ -1,0 +1,23 @@
+{
+  "name": "my-nesoi-project",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "compile":  "tsx bin/compiler/compile.ts",
+    "bundle":   "tsx bin/compiler/bundle.ts",
+    "sandbox":  "tsx bin/sandbox.ts",
+    "app":      "tsx bin/app.ts",
+    "cli":      "tsx bin/cli.ts"
+  },
+  "dependencies": {
+    "nesoi": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.14.1",
+    "@eslint/js": "9.25.0",
+    "typescript": "5.8.3",
+    "tsx": "^4.19.3",
+    "eslint": "9.25.0",
+    "typescript-eslint": "8.30.1"
+  }
+}
