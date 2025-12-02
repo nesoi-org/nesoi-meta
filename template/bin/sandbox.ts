@@ -1,5 +1,3 @@
-import 'nesoi/tools/dotenv';
-
 import { Log } from 'nesoi/lib/engine/util/log';
 import App from '../apps/example.app';
 

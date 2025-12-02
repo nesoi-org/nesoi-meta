@@ -1,4 +1,4 @@
-import { MonolythApp } from 'nesoi/lib/engine/apps/monolyth/monolyth.app';
+import { MonolythApp } from 'nesoi/lib/engine/app/native/monolyth.app';
 import Nesoi from '$';
 
 export default new MonolythApp('example-app', Nesoi)
@@ -34,7 +34,7 @@ export default new MonolythApp('example-app', Nesoi)
    *  Authentication
    */
 
-  .config.authn({
+  .config.auth({
     // Here you declare authentication providers for the authentication users
     // declared on the space (nesoi.ts)
   })

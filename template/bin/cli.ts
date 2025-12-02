@@ -1,5 +1,4 @@
 Error.stackTraceLimit = Infinity;
-import 'nesoi/tools/dotenv';
 
 import { Log } from 'nesoi/lib/engine/util/log';
 
